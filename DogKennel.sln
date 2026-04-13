@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "kennelLib", "kennelLib\kennelLib.csproj", "{35379F55-BC54-401D-A732-DF7222280D1C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KennelApp", "KennelApp\KennelApp.csproj", "{16A447F6-337D-4E1F-B4A6-27C6D546F579}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35379F55-BC54-401D-A732-DF7222280D1C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35379F55-BC54-401D-A732-DF7222280D1C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35379F55-BC54-401D-A732-DF7222280D1C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35379F55-BC54-401D-A732-DF7222280D1C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16A447F6-337D-4E1F-B4A6-27C6D546F579}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16A447F6-337D-4E1F-B4A6-27C6D546F579}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16A447F6-337D-4E1F-B4A6-27C6D546F579}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16A447F6-337D-4E1F-B4A6-27C6D546F579}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BE15FF18-B12C-4606-BF2A-7962C1BA0F25}
+	EndGlobalSection
+EndGlobal
